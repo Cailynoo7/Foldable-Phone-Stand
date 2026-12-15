@@ -4,7 +4,7 @@
     {
       "file": "cover.jpg",
       "kind": "render",
-      "generated": false
+      "generated": true
     }
   ]
 }
