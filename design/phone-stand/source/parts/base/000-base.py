@@ -65,5 +65,5 @@ for ex in notch_positions:
 assert len(base.solids())==1
 connections={'main_hinge':'free','prop_hinge':'free','detents':'free','axle_retention':'free','left_lip_hinge':'free','right_lip_hinge':'free','lip_upright_stops':'free'}
 assert all(v=='free' for v in connections.values())
-base.color=srgb('#8e9194')
+base.color=srgb('#A8CEE6')
 publish('base',base,'底座',material='petg',process='fdm',print_up='+z')

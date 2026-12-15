@@ -19,7 +19,7 @@ local_shape=local_shape+head+tip
 local_shape=local_shape-Pos(0,shoulder+tip_length-slot_length/2+0.1,0)*Box(slot_width,slot_length,head_diameter)
 assert len(local_shape.solids())==1
 body=d.deck_pose*Pos(d.lip_x,l.center_y,d.lip_axis_z)*local_shape
-body.color=srgb('#8e9194')
+body.color=srgb('#A8CEE6')
 # Axial orientation preserves the fully circular head.
 up=(0,1,0)
 publish('left_lip_pin',body,'左挡唇轴销',material='petg',process='fdm',print_up=up)

@@ -69,8 +69,8 @@
       "source": "default"
     },
     "colour": {
-      "value": "中性灰",
-      "source": "default"
+      "value": "浅蓝色",
+      "source": "user"
     },
     "model_editability": {
       "value": "可编辑的参数化模型",
@@ -116,6 +116,14 @@
     },
     "structure": {
       "value": "板式双转轴支架，底座六个等距调节槽，左右挡唇独立折叠",
+      "source": "user"
+    },
+    "colour_hex": {
+      "value": "#A8CEE6",
+      "source": "default"
+    },
+    "cover_rendering": {
+      "value": "封面严格使用模型几何直接渲染，4:3展示展开与完全收拢的两只浅蓝色支架",
       "source": "user"
     }
   },

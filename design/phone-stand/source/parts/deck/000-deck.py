@@ -33,5 +33,5 @@ local_shape=local_shape-b.axle_cylinder(b.attach_x,0,-b.drop,prop_r+0.4,b.width-
 assert len(local_shape.solids())==1
 deck_pose=Pos(b.main_x,0,b.main_z)*Rot(0,-b.pose_angle,0)
 body=deck_pose*local_shape
-body.color=srgb('#8e9194')
+body.color=srgb('#A8CEE6')
 publish('deck',body,'承托板',material='petg',process='fdm',print_up=(0,-1,0))

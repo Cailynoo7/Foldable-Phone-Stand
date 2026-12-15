@@ -16,5 +16,5 @@ assert len(local_shape.solids())==1
 beta=0.0 if b.folded else degrees(asin((b.pivot_z-b.tip_z)/b.leg_len))
 brace_pose=Pos(b.pivot_x,0,b.pivot_z)*Rot(0,beta,0)
 body=brace_pose*local_shape
-body.color=srgb('#8e9194')
+body.color=srgb('#A8CEE6')
 publish('brace',body,'支撑板',material='petg',process='fdm',print_up=(0,-1,0))

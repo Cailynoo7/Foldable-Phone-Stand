@@ -17,5 +17,5 @@ local_shape=local_shape+head+tip
 local_shape=local_shape-Pos(0,shoulder_y+tip_length-slot_length/2+0.1,0)*Box(slot_width,slot_length,head_diameter)
 assert len(local_shape.solids())==1
 body=Pos(b.pivot_x,0,b.pivot_z)*local_shape
-body.color=srgb('#8e9194')
+body.color=srgb('#A8CEE6')
 publish('prop_pin',body,'支撑轴销',material='petg',process='fdm',print_up='+y')

@@ -19,5 +19,5 @@ assert len(local_shape.solids())==1
 pose_angle=90.0 if b.folded else d.lip_fold_angle
 lip_pose=d.deck_pose*Pos(d.lip_x,center_y,d.lip_axis_z)*Rot(0,pose_angle,0)
 body=lip_pose*local_shape
-body.color=srgb('#8e9194')
+body.color=srgb('#A8CEE6')
 publish('left_lip',body,'左挡唇',material='petg',process='fdm',print_up=(0,-1,0))

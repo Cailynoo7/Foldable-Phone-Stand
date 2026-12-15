@@ -12,7 +12,7 @@
           "target": "base",
           "order": 0,
           "path": "design/phone-stand/source/parts/base/000-base.py",
-          "sha256": "45877efd531eef18544ac754c2510a905423c71a854878fad374c4726f77021a"
+          "sha256": "47e3226c56fbfbce9a8ff05b96e1da185ab2ffdd037b087bacf31ae247899a76"
         }
       ],
       "dependencies": []
@@ -26,7 +26,7 @@
           "target": "deck",
           "order": 0,
           "path": "design/phone-stand/source/parts/deck/000-deck.py",
-          "sha256": "2065369810d20092b33e95adf0a61f86fec274f17acbbbb3cebc368cbf384f06"
+          "sha256": "3f1ecac9bc9033849a40b6593a1b7b5c192c3d83f5bcc7ecb71864495f3484e2"
         }
       ],
       "dependencies": [
@@ -42,7 +42,7 @@
           "target": "brace",
           "order": 0,
           "path": "design/phone-stand/source/parts/brace/000-brace.py",
-          "sha256": "757b6b89ad797f20735d4ca9ed468c7fb41cb79644ab4b6c1a07400ff66dbbb4"
+          "sha256": "471656a2d3b3d5f8676ecb11861a863dbbdc856b26b8bca34237b46741a7f3a5"
         }
       ],
       "dependencies": [
@@ -59,7 +59,7 @@
           "target": "main_pin",
           "order": 0,
           "path": "design/phone-stand/source/parts/main_pin/000-main_pin.py",
-          "sha256": "8263b7bd3ed8ce01763164901002276162894b6e1338f0d2fb144fe2cf42c94b"
+          "sha256": "5c30e505aeb36ea47bfb819368e1c04b9023014648f844f37f8092a5b2576aad"
         }
       ],
       "dependencies": [
@@ -75,7 +75,7 @@
           "target": "prop_pin",
           "order": 0,
           "path": "design/phone-stand/source/parts/prop_pin/000-prop_pin.py",
-          "sha256": "e2fe5e4cda3bd8ed22d971be536ec4276db9f6a3015d8d56a90944211b951277"
+          "sha256": "abd066f258905be95b26bbc54015a285ecd42c6933acc4d5f5e529e593ed7960"
         }
       ],
       "dependencies": [
@@ -91,7 +91,7 @@
           "target": "left_lip",
           "order": 0,
           "path": "design/phone-stand/source/parts/left_lip/000-left_lip.py",
-          "sha256": "9654503915e1bee40894b0f4eed6e0f94ee255cde3be989ec59f5808109fdc1d"
+          "sha256": "f1518b8c654fdf546926171270a2adbfcda4886f2ac21b974b866c08f6d05f9a"
         }
       ],
       "dependencies": [
@@ -108,7 +108,7 @@
           "target": "right_lip",
           "order": 0,
           "path": "design/phone-stand/source/parts/right_lip/000-right_lip.py",
-          "sha256": "b3772170565ec5d29be2a3f5731b1f11c5a3a84ee8095ad1a16d4bd835b1f785"
+          "sha256": "6a3446829bb3b1f59eb90e6f64d7d03f9cc7db3e2c926f233fd73f485798513e"
         }
       ],
       "dependencies": [
@@ -125,7 +125,7 @@
           "target": "left_lip_pin",
           "order": 0,
           "path": "design/phone-stand/source/parts/left_lip_pin/000-left_lip_pin.py",
-          "sha256": "85d0864dadfddad08766aeb08134e06f7876c4f66d15cfc97d59505a771cdbc0"
+          "sha256": "2e1a7c74455de5d798e9d1424daf4687ea8f0408f58b22308fa236ee26de8479"
         }
       ],
       "dependencies": [
@@ -143,7 +143,7 @@
           "target": "right_lip_pin",
           "order": 0,
           "path": "design/phone-stand/source/parts/right_lip_pin/000-right_lip_pin.py",
-          "sha256": "436be06ed340d3cbd38881b635cb85bc5760774fb6c488233384731dd1cf860c"
+          "sha256": "e2946f460d8db2405a447352925141b60768756294f432515f2151e46e15bf56"
         }
       ],
       "dependencies": [
@@ -166,7 +166,7 @@
         1
       ],
       "kind": "generated",
-      "shapeHash": "5812fc735d5b48049686f2dc0ddafdad5c3e74736106e17c5f35b8a0ff8216cf",
+      "shapeHash": "f3eefc3af5392dad39dbb683015c90b6ef08cd8d48667f412815061b48b3cacd",
       "transform": {
         "positionMm": [
           0,
@@ -199,7 +199,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "15a41a664c6d44b2a336edbccf7795f7afe668c6ec22ad6f02138c44922aba9b",
+      "shapeHash": "6f566014d1ae538f0628fc69076772fab49977ae77fbeb733770e8472fb8acfd",
       "transform": {
         "positionMm": [
           0,
@@ -232,7 +232,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "1c1797fa25a6a39f7e7935bee916aeb559e379845a3eaf99ddbd9dabf64cb5d8",
+      "shapeHash": "41479bac915f358f17d0d497699bfc589ee4c4c35035009b5a2b3a70311948c5",
       "transform": {
         "positionMm": [
           0,
@@ -265,7 +265,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "dd1554b2ececfe904d89209813dfe399231ac603a0219f8b5a442c6315479981",
+      "shapeHash": "dd3e3df4fc42cfea18d34b0682f6565dabba05934ac92ed6deda7bb759cb0919",
       "transform": {
         "positionMm": [
           0,
@@ -298,7 +298,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "16a923e9f56f1b8462e6ac7348a929330f9ba24b8d3da937c90eee04187c859b",
+      "shapeHash": "0661112508a5a73925df6fa737313d3f442954a859665663ffe14be3567f234a",
       "transform": {
         "positionMm": [
           0,
@@ -331,7 +331,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "9a23a935dd30c80d80ba41a97fff1042740f1ac245fc7c8bb5decbbeda37f57b",
+      "shapeHash": "a00cc05eeb99ee3e7eb5f1d4ea129955c055293a70b006115dc1543e3a634772",
       "transform": {
         "positionMm": [
           0,
@@ -364,7 +364,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "673995ad03f3e320371a54645aa7f017a96795959fff65ce3b0db73d4830a21c",
+      "shapeHash": "120004e9b0aabed51141756c7e85f6c8c6070913cecc19dbcaa0a58d843052ec",
       "transform": {
         "positionMm": [
           0,
@@ -397,7 +397,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "a21616f6e21b53f8d4cbd3a943d5e45ad1f3d7a6f18fd438057f734b91310479",
+      "shapeHash": "b3bf66cca9510f8d5424e658d3f5262598b3ab66d157160e7b5a42639a692f72",
       "transform": {
         "positionMm": [
           0,
@@ -430,7 +430,7 @@
         0
       ],
       "kind": "generated",
-      "shapeHash": "000858bbf71206023ba1e9190e0426811ee57185ec6a79b49d7f211c1fd5e38c",
+      "shapeHash": "deb6dc357b79c2ae0ec31d637f7451ed8c3cd80327c224e8ab2ab8038bc2c362",
       "transform": {
         "positionMm": [
           0,
@@ -454,7 +454,7 @@
   ],
   "assets": [],
   "fits": [],
-  "updatedAt": "2026-12-14T06:08:20.506Z",
+  "updatedAt": "2026-12-15T08:00:08.460Z",
   "parameters": {
     "base": {
       "base_length": 126,
