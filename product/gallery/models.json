@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "file": "models/phone-stand.glb",
+      "design": "phone-stand",
+      "title": "桌面手机支架（雏形）"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "artifact_level": "assembly",
+  "deliverable_intent": "visual_draft",
+  "summary": "双转轴及独立折叠挡唇的参数化手机支架。",
+  "required_interfaces": [
+    {
+      "id": "folding_joints",
+      "kind": "internal_fit",
+      "description": "双转轴、档位支撑以及收拢行程的几何检查",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "folding_lips",
+      "kind": "internal_fit",
+      "description": "左右挡唇各自可向内翻平并带竖起限位",
+      "source": "user_requested",
+      "required": true
+    }
+  ],
+  "external_references": [],
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "phone_stand",
+        "design_id": "phone-stand",
+        "description": "参数化双转轴折叠手机支架",
+        "delivery_target": "visual_review",
+        "interface_ids": [
+          "folding_joints",
+          "folding_lips"
+        ],
+        "reference_ids": []
+      }
+    ]
+  },
+  "open_questions": []
+}

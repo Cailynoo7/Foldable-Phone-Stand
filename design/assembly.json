@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "coordinateFrame": "makit-world-z-up",
+  "placements": {},
+  "fits": [],
+  "steps": [
+    {
+      "title": "放置底座",
+      "parts": [
+        "phone-stand:base"
+      ]
+    },
+    {
+      "title": "对齐承托板主轴孔",
+      "parts": [
+        "phone-stand:deck"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "插入主轴销",
+      "note": "轴销卡扣插入力与耐久仍需试印验证。",
+      "parts": [
+        "phone-stand:main_pin"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "装入支撑板",
+      "parts": [
+        "phone-stand:brace"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "插入支撑轴销",
+      "parts": [
+        "phone-stand:prop_pin"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "装入左挡唇",
+      "parts": [
+        "phone-stand:left_lip"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "插入左挡唇轴销",
+      "parts": [
+        "phone-stand:left_lip_pin"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "装入右挡唇",
+      "parts": [
+        "phone-stand:right_lip"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "插入右挡唇轴销",
+      "note": "收拢时先翻平左右挡唇，再略抬托板脱档、将支撑板贴近托板，最后放平。",
+      "parts": [
+        "phone-stand:right_lip_pin"
+      ],
+      "from": "-y"
+    }
+  ],
+  "updatedAt": "2026-12-14T05:53:54.634Z"
+}

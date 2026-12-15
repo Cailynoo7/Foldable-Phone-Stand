@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "手机支架",
+  "title": "Foldable Phone Stand",
+  "summary": "A foldable phone stand that folds flat for easy carrying and opens into a stable desktop holder for hands-free viewing.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

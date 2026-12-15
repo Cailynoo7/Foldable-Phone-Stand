@@ -1,0 +1,21 @@
+b=part('base')
+shaft_diameter=param('shaft_diameter',4.2)
+head_diameter=param('head_diameter',7.6)
+head_thickness=param('head_thickness',1.6)
+tip_diameter=param('snap_tip_diameter',5.2)
+tip_length=param('snap_tip_length',3.0)
+slot_width=param('flex_slot_width',1.0)
+slot_length=param('flex_slot_length',10.0)
+shoulder_y=b.width/2+0.5
+lo=-b.width/2-0.3
+hi=shoulder_y+0.2
+local_shape=b.axle_cylinder(0,(lo+hi)/2,0,shaft_diameter/2,hi-lo)
+head=b.axle_cylinder(0,lo-head_thickness/2,0,head_diameter/2,head_thickness)
+head=fillet(head.edges().filter_by(GeomType.CIRCLE),0.35)
+tip=Pos(0,shoulder_y+tip_length/2,0)*Rot(-90,0,0)*Cone(tip_diameter/2,shaft_diameter/2-0.3,tip_length)
+local_shape=local_shape+head+tip
+local_shape=local_shape-Pos(0,shoulder_y+tip_length-slot_length/2+0.1,0)*Box(slot_width,slot_length,head_diameter)
+assert len(local_shape.solids())==1
+body=Pos(b.pivot_x,0,b.pivot_z)*local_shape
+body.color=srgb('#8e9194')
+publish('prop_pin',body,'支撑轴销',material='petg',process='fdm',print_up='+y')

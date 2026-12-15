@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "base",
+      "label": "base",
+      "cells": [
+        {
+          "id": "base",
+          "target": "base",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/base/000-base.py",
+          "sha256": "45877efd531eef18544ac754c2510a905423c71a854878fad374c4726f77021a"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "deck",
+      "label": "deck",
+      "cells": [
+        {
+          "id": "deck",
+          "target": "deck",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/deck/000-deck.py",
+          "sha256": "2065369810d20092b33e95adf0a61f86fec274f17acbbbb3cebc368cbf384f06"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "brace",
+      "label": "brace",
+      "cells": [
+        {
+          "id": "brace",
+          "target": "brace",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/brace/000-brace.py",
+          "sha256": "757b6b89ad797f20735d4ca9ed468c7fb41cb79644ab4b6c1a07400ff66dbbb4"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "deck"
+      ]
+    },
+    {
+      "id": "main_pin",
+      "label": "main_pin",
+      "cells": [
+        {
+          "id": "main_pin",
+          "target": "main_pin",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/main_pin/000-main_pin.py",
+          "sha256": "8263b7bd3ed8ce01763164901002276162894b6e1338f0d2fb144fe2cf42c94b"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "prop_pin",
+      "label": "prop_pin",
+      "cells": [
+        {
+          "id": "prop_pin",
+          "target": "prop_pin",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/prop_pin/000-prop_pin.py",
+          "sha256": "e2fe5e4cda3bd8ed22d971be536ec4276db9f6a3015d8d56a90944211b951277"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "left_lip",
+      "label": "left_lip",
+      "cells": [
+        {
+          "id": "left_lip",
+          "target": "left_lip",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/left_lip/000-left_lip.py",
+          "sha256": "9654503915e1bee40894b0f4eed6e0f94ee255cde3be989ec59f5808109fdc1d"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "deck"
+      ]
+    },
+    {
+      "id": "right_lip",
+      "label": "right_lip",
+      "cells": [
+        {
+          "id": "right_lip",
+          "target": "right_lip",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/right_lip/000-right_lip.py",
+          "sha256": "b3772170565ec5d29be2a3f5731b1f11c5a3a84ee8095ad1a16d4bd835b1f785"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "deck"
+      ]
+    },
+    {
+      "id": "left_lip_pin",
+      "label": "left_lip_pin",
+      "cells": [
+        {
+          "id": "left_lip_pin",
+          "target": "left_lip_pin",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/left_lip_pin/000-left_lip_pin.py",
+          "sha256": "85d0864dadfddad08766aeb08134e06f7876c4f66d15cfc97d59505a771cdbc0"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "deck",
+        "left_lip"
+      ]
+    },
+    {
+      "id": "right_lip_pin",
+      "label": "right_lip_pin",
+      "cells": [
+        {
+          "id": "right_lip_pin",
+          "target": "right_lip_pin",
+          "order": 0,
+          "path": "design/phone-stand/source/parts/right_lip_pin/000-right_lip_pin.py",
+          "sha256": "436be06ed340d3cbd38881b635cb85bc5760774fb6c488233384731dd1cf860c"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "deck",
+        "right_lip"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "base",
+      "target": "base",
+      "label": "底座",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "5812fc735d5b48049686f2dc0ddafdad5c3e74736106e17c5f35b8a0ff8216cf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "deck",
+      "target": "deck",
+      "label": "承托板",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "15a41a664c6d44b2a336edbccf7795f7afe668c6ec22ad6f02138c44922aba9b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "brace",
+      "target": "brace",
+      "label": "支撑板",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "1c1797fa25a6a39f7e7935bee916aeb559e379845a3eaf99ddbd9dabf64cb5d8",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "main_pin",
+      "target": "main_pin",
+      "label": "主轴销",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "dd1554b2ececfe904d89209813dfe399231ac603a0219f8b5a442c6315479981",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "prop_pin",
+      "target": "prop_pin",
+      "label": "支撑轴销",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "16a923e9f56f1b8462e6ac7348a929330f9ba24b8d3da937c90eee04187c859b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "left_lip",
+      "target": "left_lip",
+      "label": "左挡唇",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "9a23a935dd30c80d80ba41a97fff1042740f1ac245fc7c8bb5decbbeda37f57b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_lip",
+      "target": "right_lip",
+      "label": "右挡唇",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "673995ad03f3e320371a54645aa7f017a96795959fff65ce3b0db73d4830a21c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "left_lip_pin",
+      "target": "left_lip_pin",
+      "label": "左挡唇轴销",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "a21616f6e21b53f8d4cbd3a943d5e45ad1f3d7a6f18fd438057f734b91310479",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "right_lip_pin",
+      "target": "right_lip_pin",
+      "label": "右挡唇轴销",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "000858bbf71206023ba1e9190e0426811ee57185ec6a79b49d7f211c1fd5e38c",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-14T06:08:20.506Z",
+  "parameters": {
+    "base": {
+      "base_length": 126,
+      "width": 70,
+      "base_thickness": 6,
+      "corner_radius": 5,
+      "main_axis_x": 8,
+      "main_axis_height": 15.5,
+      "main_barrel_radius": 6,
+      "bearing_diameter": 4.8,
+      "deck_length": 114,
+      "deck_thickness": 5,
+      "prop_pivot_distance": 60,
+      "prop_pivot_drop": 5,
+      "prop_length": 52,
+      "prop_tip_radius": 2.5,
+      "detent_radius": 2.9,
+      "folded": false,
+      "hinge_axial_gap": 0.5,
+      "base_sleeve_length": 11,
+      "detent_count": 6,
+      "detent_start": 56.43145263954281,
+      "detent_pitch": 10.145229894241742,
+      "detent_index": 5
+    },
+    "deck": {
+      "lip_height": 18,
+      "lip_position": 16,
+      "lip_center_gap": 24,
+      "deck_edge_radius": 1,
+      "prop_barrel_radius": 4,
+      "prop_sleeve_length": 14,
+      "deck_start": 7.5,
+      "lip_hinge_radius": 3.5,
+      "lip_axis_height": 6.2,
+      "lip_bearing_diameter": 3.6,
+      "lip_sleeve_length": 4,
+      "lip_fold_angle": 0
+    },
+    "brace": {
+      "prop_thickness": 5,
+      "prop_edge_radius": 0.8,
+      "prop_side_margin": 3,
+      "prop_plate_start": 6
+    },
+    "main_pin": {
+      "shaft_diameter": 4.2,
+      "head_diameter": 7.6,
+      "head_thickness": 1.6,
+      "snap_tip_diameter": 5.2,
+      "snap_tip_length": 3,
+      "flex_slot_width": 1,
+      "flex_slot_length": 10
+    },
+    "prop_pin": {
+      "shaft_diameter": 4.2,
+      "head_diameter": 7.6,
+      "head_thickness": 1.6,
+      "snap_tip_diameter": 5.2,
+      "snap_tip_length": 3,
+      "flex_slot_width": 1,
+      "flex_slot_length": 10
+    },
+    "left_lip": {
+      "blade_thickness": 4,
+      "blade_edge_radius": 1.2,
+      "blade_start": 4.1,
+      "upright_stop_depth": 2
+    },
+    "right_lip": {
+      "blade_thickness": 4,
+      "blade_edge_radius": 1.2,
+      "blade_start": 4.1,
+      "upright_stop_depth": 2
+    },
+    "left_lip_pin": {
+      "shaft_diameter": 3,
+      "head_diameter": 5.6,
+      "head_thickness": 1.4,
+      "snap_tip_diameter": 4,
+      "snap_tip_length": 2.5,
+      "flex_slot_width": 0.7,
+      "flex_slot_length": 6
+    },
+    "right_lip_pin": {
+      "shaft_diameter": 3,
+      "head_diameter": 5.6,
+      "head_thickness": 1.4,
+      "snap_tip_diameter": 4,
+      "snap_tip_length": 2.5,
+      "flex_slot_width": 0.7,
+      "flex_slot_length": 6
+    }
+  }
+}

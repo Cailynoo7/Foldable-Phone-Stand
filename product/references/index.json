@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "file": "generated/exec-233e3d76-2870-4d73-97a6-766061d9988c.png",
+      "sha256": "5b4b2e13381241d94c90e5e3a61eb7ba8b5275f0bdea45af19d84913b234c76c",
+      "bytes": 1855751,
+      "addedAt": "2026-12-15T05:06:03.098Z",
+      "share": false
+    },
+    {
+      "file": "generated/exec-d6fb1a19-246a-4b6a-97cd-b85ec67b14b0.png",
+      "sha256": "ec90dfac7308e6f71feb9a88b819ba7cb30f8ce870c88bdc33f2fdd8b8a3994f",
+      "bytes": 1861268,
+      "addedAt": "2026-12-15T05:06:03.100Z",
+      "share": false
+    }
+  ]
+}

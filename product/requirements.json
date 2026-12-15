@@ -1,0 +1,123 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "mechanical",
+      "source": "user"
+    },
+    "product_name": {
+      "value": "桌面手机支架",
+      "source": "default"
+    },
+    "phone_fit": {
+      "value": "通用手机，带壳使用",
+      "source": "user"
+    },
+    "delivery_scope": {
+      "value": "可编辑参数化模型，保留折叠并微调外观",
+      "source": "user"
+    },
+    "presentation": {
+      "value": "中性命名，无品牌文字或装饰标识",
+      "source": "user"
+    },
+    "hardware_approach": {
+      "value": "纯机械多部件折叠支架，无电子器件和电路板",
+      "source": "default"
+    },
+    "design_direction": {
+      "value": "板式折叠轮廓、双转轴、圆角挡唇及底座边缘",
+      "source": "user"
+    },
+    "phone_envelope_mm": {
+      "value": {
+        "width": [
+          65,
+          85
+        ],
+        "height": [
+          140,
+          175
+        ],
+        "thickness_including_case_max": 15
+      },
+      "source": "default"
+    },
+    "manufacturing_method": {
+      "value": "fdm",
+      "source": "default"
+    },
+    "stand_size_mm": {
+      "value": {
+        "base": [
+          126,
+          70
+        ],
+        "folded_including_pins": [
+          126,
+          75.4,
+          25.7
+        ]
+      },
+      "source": "default"
+    },
+    "adjustment": {
+      "value": "支架可折叠，并通过底座档位调节角度",
+      "source": "user"
+    },
+    "placement": {
+      "value": "横竖放及带壳适配待验证",
+      "source": "default"
+    },
+    "colour": {
+      "value": "中性灰",
+      "source": "default"
+    },
+    "model_editability": {
+      "value": "可编辑的参数化模型",
+      "source": "user"
+    },
+    "adjustment_angles_degrees": {
+      "value": [
+        25.0,
+        33.119809,
+        39.257763,
+        44.082389,
+        47.725895,
+        50.0
+      ],
+      "source": "default"
+    },
+    "hinge_clearance_mm": {
+      "value": {
+        "radial": 0.3,
+        "axial": 0.5
+      },
+      "source": "default"
+    },
+    "axle_approach": {
+      "value": "四根独立打印插销，无螺丝；卡扣插销寿命待试印验证",
+      "source": "default"
+    },
+    "folding_lips": {
+      "value": "左右两块承托挡唇均可独立折叠",
+      "source": "user"
+    },
+    "axle_head_shape": {
+      "value": "每根轴销均采用完整圆形销头",
+      "source": "user"
+    },
+    "detent_spacing": {
+      "value": "底座六个槽等中心距排列",
+      "source": "user"
+    },
+    "detent_pitch_mm": {
+      "value": 10.145229894241742,
+      "source": "default"
+    },
+    "structure": {
+      "value": "板式双转轴支架，底座六个等距调节槽，左右挡唇独立折叠",
+      "source": "user"
+    }
+  },
+  "open_questions": []
+}
